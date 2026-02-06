@@ -16,7 +16,7 @@ public class Calculator {
 
        double num2 = sc.nextDouble();
 
-       System.out.println("Enter the operator (+, -, *, /):");
+       System.out.println("Enter the operator (+, -, *, ):");
 
        char operator = sc.next().charAt(0);
 
